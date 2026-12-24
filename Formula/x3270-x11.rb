@@ -11,8 +11,8 @@ class X3270X11 < Formula
   end
 
   bottle do
-    root_url "https://github.com/rfc1459/homebrew-personal/releases/download/x3270-x11-4.5ga5_1"
-    sha256 arm64_golden_gate: "77af785c92fcb586c4e9266efa635322a156b254b0d7b50e31b31e6ddc10fd7a"
+    root_url "https://github.com/rfc1459/homebrew-personal/releases/download/x3270-x11-4.5ga6"
+    sha256 arm64_golden_gate: "093a3f901c47f799991236e86968bbff94ca1d672608a9b3b964eb899f000ab8"
   end
 
   depends_on "bdftopcf" => :build
